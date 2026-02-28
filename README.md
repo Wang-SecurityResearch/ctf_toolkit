@@ -29,7 +29,7 @@ Standard Python requests (using `ssl.py` or `urllib`) cast a very recognizable a
 To install the latest version directly via pip:
 
 ```bash
-pip install ctf_toolkit
+pip install .
 ```
 
 *(Note: Ensure you are running on a supported Windows environment as the toolkit relies on OS-specific ctypes loading for the underlying packet engine.)*
@@ -81,3 +81,4 @@ else:
 This software is provided exactly as-is. It is designed **strictly** for academic research, developing defensive strategies, and performing authorized security assessments (e.g., Penetration Testing, CTFs). 
 
 The creators and contributors of this repository are **NOT** responsible for any illegal, malicious, or abusive application of these tools. Do not use this toolkit against any networks or applications for which you do not have explicit, written permission from the owner.
+
